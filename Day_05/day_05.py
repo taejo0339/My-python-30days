@@ -346,8 +346,8 @@
 
 # Exercises: Level 2
 # 2-1
-ages = [19, 22, 19, 24, 20, 25, 26, 24, 25, 24]
-ages.sort()
+# ages = [19, 22, 19, 24, 20, 25, 26, 24, 25, 24]
+# ages.sort()
 # minimum_age = ages[0]
 # maximum_age = ages[-1]
 # print(minimum_age)
@@ -362,10 +362,10 @@ ages.sort()
 # 2-3
 # 변수            → 번호 (그냥 숫자)
 # 리스트[변수]     → 그 번호에 있는 값
-middle_ages = len(ages) // 2
-middle_ages_two = middle_ages - 1
-print(middle_ages)
-print((ages[middle_ages] + ages[middle_ages_two]) / 2)
+# middle_ages = len(ages) // 2
+# middle_ages_two = middle_ages - 1
+# print(middle_ages)
+# print((ages[middle_ages] + ages[middle_ages_two]) / 2)
 # 괄호는 계산 순서를 바꿀 때만 쓴다 (= 오른쪽 전체는 감쌀 필요 없음)
 # (24 + 24) / 2 → 24.0 ✅ 더하기 먼저 / 24 + 24 / 2 → 36.0 ❌ 나누기 먼저
 
