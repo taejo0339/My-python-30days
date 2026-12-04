@@ -1,4 +1,3 @@
-# Day01
 # 자료형 - 숫자
 # print("Hello world!")
 
